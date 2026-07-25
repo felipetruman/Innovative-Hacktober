@@ -15,7 +15,7 @@
   "author": "Sanjit1",
   "license": "MIT",
   "dependencies": {
-    "electron": "^6.0.11",
+    "electron": "^43.2.0",
     "random-words": "^1.1.0"
   }
 }
